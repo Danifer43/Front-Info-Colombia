@@ -1,0 +1,20 @@
+------------------------------
+---------- Libraries----------
+------------------------------
+
+Console Commands
+npm i @fortawesome/fontawesome-free
+npm i boostrap
+npm i react-bootstrap
+npm i react-router-dom
+npm i react-toastify
+
+------------------------------
+---------- importamos la librerias en el index.tsx----------
+------------------------------
+
+import 'bootstrap/dist/css/bootstrap.min.css';
+import 'bootstrap/dist/js/bootstrap.min.js';
+
+import '@fortawesome/fontawesome-free/css/all.min.css';
+import 'reac-toastify/dist/js/ReactToastify';
